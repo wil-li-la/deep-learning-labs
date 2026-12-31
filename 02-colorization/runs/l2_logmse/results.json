@@ -1,0 +1,13 @@
+{
+  "exp": "l2_logmse",
+  "change": "L1 → 每張圖 L2 + 0.007·ln(MSE+1e-4)，ab 空間",
+  "best_epoch": 17,
+  "val_psnr": 25.203436514370427,
+  "val_chroma": 9.13174057006836,
+  "test_psnr": 25.08762131525142,
+  "test_chroma": 9.244216918945312,
+  "epochs": 30,
+  "lr": 0.001,
+  "batch_size": 128,
+  "train_time_s": 884
+}

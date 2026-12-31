@@ -1,0 +1,14 @@
+{
+ "run": "R3_s0",
+ "seed": 0,
+ "epochs": 40,
+ "lr": 0.001,
+ "label_interp": "nearest",
+ "select": "miou",
+ "bn_diag": false,
+ "model": "ta_skip",
+ "loss": "ce_dice",
+ "scale_min": 0.5,
+ "scale_max": 2.0,
+ "scale_mode": "log"
+}

@@ -1,0 +1,61 @@
+code cells with outputs: 69
+[cell 20] epoch   1/50  loss 0.0818  val PSNR 23.427 dB  chroma  1.98  (39s)  raw model 24.107  <- best
+[cell 20] epoch   2/50  loss 0.0773  val PSNR 24.007 dB  chroma  3.07  (77s)  raw model 24.750  <- best
+[cell 20] epoch   3/50  loss 0.0766  val PSNR 24.008 dB  chroma  6.01  (114s)  raw model 24.766  <- best
+[cell 20] epoch   4/50  loss 0.0759  val PSNR 23.936 dB  chroma  7.52  (151s)  raw model 24.852
+[cell 20] epoch   5/50  loss 0.0756  val PSNR 23.872 dB  chroma  8.69  (188s)  raw model 24.590
+[cell 20] epoch   6/50  loss 0.0751  val PSNR 23.838 dB  chroma  9.61  (225s)  raw model 24.933
+[cell 20] epoch   7/50  loss 0.0748  val PSNR 23.946 dB  chroma  9.66  (262s)  raw model 24.947
+[cell 20] epoch   8/50  loss 0.0744  val PSNR 23.999 dB  chroma 10.01  (299s)  raw model 24.916
+[cell 20] epoch   9/50  loss 0.0741  val PSNR 24.078 dB  chroma 10.19  (335s)  raw model 24.971  <- best
+[cell 20] epoch  10/50  loss 0.0738  val PSNR 24.225 dB  chroma  9.93  (371s)  raw model 24.990  <- best
+[cell 20] epoch  11/50  loss 0.0736  val PSNR 24.434 dB  chroma  9.35  (408s)  raw model 24.987  <- best
+[cell 20] epoch  12/50  loss 0.0733  val PSNR 24.565 dB  chroma  9.31  (450s)  raw model 24.939  <- best
+[cell 20] epoch  13/50  loss 0.0731  val PSNR 24.722 dB  chroma  9.02  (490s)  raw model 25.042  <- best
+[cell 20] epoch  14/50  loss 0.0728  val PSNR 24.872 dB  chroma  8.78  (526s)  raw model 25.178  <- best
+[cell 20] epoch  15/50  loss 0.0725  val PSNR 25.020 dB  chroma  8.57  (563s)  raw model 25.137  <- best
+[cell 20] epoch  16/50  loss 0.0723  val PSNR 25.126 dB  chroma  8.51  (599s)  raw model 25.051  <- best
+[cell 20] epoch  17/50  loss 0.0720  val PSNR 25.212 dB  chroma  8.43  (635s)  raw model 25.076  <- best
+[cell 20] epoch  18/50  loss 0.0717  val PSNR 25.273 dB  chroma  8.48  (675s)  raw model 25.157  <- best
+[cell 20] epoch  19/50  loss 0.0716  val PSNR 25.319 dB  chroma  8.48  (716s)  raw model 25.154  <- best
+[cell 20] epoch  20/50  loss 0.0712  val PSNR 25.351 dB  chroma  8.55  (758s)  raw model 25.058  <- best
+[cell 20] epoch  21/50  loss 0.0710  val PSNR 25.377 dB  chroma  8.57  (799s)  raw model 25.130  <- best
+[cell 20] epoch  22/50  loss 0.0708  val PSNR 25.400 dB  chroma  8.62  (841s)  raw model 25.105  <- best
+[cell 20] epoch  23/50  loss 0.0705  val PSNR 25.417 dB  chroma  8.70  (882s)  raw model 25.081  <- best
+[cell 20] epoch  24/50  loss 0.0702  val PSNR 25.432 dB  chroma  8.75  (924s)  raw model 25.063  <- best
+[cell 20] epoch  25/50  loss 0.0699  val PSNR 25.443 dB  chroma  8.85  (966s)  raw model 25.072  <- best
+[cell 20] epoch  26/50  loss 0.0698  val PSNR 25.452 dB  chroma  8.95  (1007s)  raw model 25.211  <- best
+[cell 20] epoch  27/50  loss 0.0694  val PSNR 25.460 dB  chroma  9.02  (1049s)  raw model 25.037  <- best
+[cell 20] epoch  28/50  loss 0.0691  val PSNR 25.463 dB  chroma  9.10  (1090s)  raw model 25.196  <- best
+[cell 20] epoch  29/50  loss 0.0688  val PSNR 25.466 dB  chroma  9.16  (1132s)  raw model 25.218  <- best
+[cell 20] epoch  30/50  loss 0.0687  val PSNR 25.472 dB  chroma  9.16  (1173s)  raw model 25.284  <- best
+[cell 20] epoch  31/50  loss 0.0683  val PSNR 25.476 dB  chroma  9.20  (1215s)  raw model 25.241  <- best
+[cell 20] epoch  32/50  loss 0.0682  val PSNR 25.474 dB  chroma  9.23  (1256s)  raw model 25.207
+[cell 20] epoch  33/50  loss 0.0678  val PSNR 25.472 dB  chroma  9.29  (1298s)  raw model 25.289
+[cell 20] epoch  34/50  loss 0.0676  val PSNR 25.475 dB  chroma  9.34  (1339s)  raw model 25.265
+[cell 20] epoch  35/50  loss 0.0673  val PSNR 25.479 dB  chroma  9.35  (1380s)  raw model 25.167  <- best
+[cell 20] epoch  36/50  loss 0.0671  val PSNR 25.481 dB  chroma  9.38  (1422s)  raw model 25.108  <- best
+[cell 20] epoch  37/50  loss 0.0668  val PSNR 25.482 dB  chroma  9.41  (1463s)  raw model 25.281  <- best
+[cell 20] epoch  38/50  loss 0.0664  val PSNR 25.475 dB  chroma  9.45  (1504s)  raw model 25.310
+[cell 20] epoch  39/50  loss 0.0661  val PSNR 25.469 dB  chroma  9.50  (1546s)  raw model 25.158
+[cell 20] epoch  40/50  loss 0.0659  val PSNR 25.467 dB  chroma  9.49  (1582s)  raw model 25.326
+[cell 20] epoch  41/50  loss 0.0656  val PSNR 25.464 dB  chroma  9.50  (1622s)  raw model 25.210
+[cell 20] epoch  42/50  loss 0.0654  val PSNR 25.458 dB  chroma  9.56  (1660s)  raw model 25.251
+[cell 20] epoch  43/50  loss 0.0651  val PSNR 25.452 dB  chroma  9.59  (1699s)  raw model 25.302
+[cell 20] epoch  44/50  loss 0.0648  val PSNR 25.448 dB  chroma  9.59  (1736s)  raw model 25.119
+[cell 20] epoch  45/50  loss 0.0645  val PSNR 25.440 dB  chroma  9.63  (1772s)  raw model 25.157
+[cell 20] epoch  46/50  loss 0.0644  val PSNR 25.435 dB  chroma  9.66  (1809s)  raw model 25.108
+[cell 20] epoch  47/50  loss 0.0639  val PSNR 25.426 dB  chroma  9.70  (1846s)  raw model 25.243
+[cell 20] epoch  48/50  loss 0.0637  val PSNR 25.426 dB  chroma  9.74  (1883s)  raw model 25.155
+[cell 20] epoch  49/50  loss 0.0635  val PSNR 25.425 dB  chroma  9.73  (1920s)  raw model 25.231
+[cell 20] epoch  50/50  loss 0.0631  val PSNR 25.418 dB  chroma  9.80  (1958s)  raw model 25.198
+
+best val PSNR: 25.482 dB   total time: 1958s
+[cell 26] test images: (1000, 32, 32, 3)
+[cell 26] test PSNR (Base)  : 25.390 dB      <- this is your Base PSNR
+  base target     : 24.50 dB   (reached)
+  grey baseline   : 23.49 dB  (gain +1.900 dB)
+  mean chroma     : 9.55  (ground truth 15.30)
+[cell 27] saved runs/final/test_public_pred.npy  shape (1000, 2, 32, 32)  dtype float32
+[cell 27] prediction file matches the evaluated model
+{'exp': 'final', 'change': '最終模型：baseline + EMA + random crop，50 epoch', 'best_epoch': 37, 'val_psnr': 25.482117475967456, 'val_chroma': 9.408181190490723, 'test_psnr': 25.389784988994396, 'test_chroma': 9.546796798706055, 'epochs': 50, 'lr': 0.001, 'batch_size': 128, 'train_time_s': 1958}

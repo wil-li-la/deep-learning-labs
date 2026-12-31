@@ -1,0 +1,13 @@
+{
+  "exp": "ema",
+  "change": "+ EMA 權重（decay 0.999，val / 存檔都用 EMA 的權重）",
+  "best_epoch": 22,
+  "val_psnr": 25.39783408093478,
+  "val_chroma": 8.744731903076172,
+  "test_psnr": 25.267433769132776,
+  "test_chroma": 8.851677894592285,
+  "epochs": 30,
+  "lr": 0.001,
+  "batch_size": 128,
+  "train_time_s": 2054
+}

@@ -1,0 +1,13 @@
+{
+  "exp": "crop_50ep",
+  "change": "+ EMA + random crop，30 → 50 epoch",
+  "best_epoch": 37,
+  "val_psnr": 25.482117475967456,
+  "val_chroma": 9.408181190490723,
+  "test_psnr": 25.389784988994396,
+  "test_chroma": 9.546796798706055,
+  "epochs": 50,
+  "lr": 0.001,
+  "batch_size": 128,
+  "train_time_s": 2029
+}

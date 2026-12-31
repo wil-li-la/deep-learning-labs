@@ -1,0 +1,5 @@
+# 跑測試和重畫圖表需要的套件（CPU 就能跑）
+numpy
+matplotlib
+torch
+pytest

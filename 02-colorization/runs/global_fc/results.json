@@ -1,0 +1,13 @@
+{
+  "exp": "global_fc",
+  "change": "+ bottleneck 加 GAP + FC(256→256) + ReLU，加回特徵（use_global=True）",
+  "best_epoch": 27,
+  "val_psnr": 25.18532119991138,
+  "val_chroma": 8.257189750671387,
+  "test_psnr": 24.945224794907016,
+  "test_chroma": 8.297478675842285,
+  "epochs": 30,
+  "lr": 0.001,
+  "batch_size": 128,
+  "train_time_s": 1076
+}

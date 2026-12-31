@@ -1,0 +1,13 @@
+{
+  "exp": "cosine",
+  "change": "+ CosineAnnealingLR(T_max=30)（不是使用者要求的，是 Claude 自己跑的）",
+  "best_epoch": 22,
+  "val_psnr": 25.241202382767064,
+  "val_chroma": 9.01603889465332,
+  "test_psnr": 25.13259424739253,
+  "test_chroma": 9.141327857971191,
+  "epochs": 30,
+  "lr": 0.001,
+  "batch_size": 128,
+  "train_time_s": 879
+}

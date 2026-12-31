@@ -1,0 +1,24 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+
+# 課程提供的資料和評分程式，不能放進 repo
+data/
+dataset/
+/02-colorization/evaluation.py
+/03-story-transformer/model/tokenizer.json
+/04-segmentation/utils/
+/05-llm-compression/verify.py
+
+# 訓練產物和 plot_runs.py 的輸出
+*.pt
+*.pth
+*.npy
+*.npz
+/05-llm-compression/out/
+/out.png
+/03-story-transformer/experiments/**/curves.png
+/03-story-transformer/experiments/compare.png
+/03-story-transformer/experiments/final_search.png

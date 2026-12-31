@@ -1,0 +1,12 @@
+{
+ "run": "R1_s1",
+ "seed": 1,
+ "epochs": 40,
+ "lr": 0.001,
+ "label_interp": "nearest",
+ "select": "miou",
+ "bn_diag": false,
+ "model": "ta_skip",
+ "loss": "ce",
+ "scale_max": 2.0
+}

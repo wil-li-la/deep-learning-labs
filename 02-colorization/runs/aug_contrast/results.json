@@ -1,0 +1,13 @@
+{
+  "exp": "aug_contrast",
+  "change": "+ EMA + 對比 augmentation（L 對整張平均拉伸 ×0.8~1.2）",
+  "best_epoch": 23,
+  "val_psnr": 25.40316113623695,
+  "val_chroma": 8.693696975708008,
+  "test_psnr": 25.33826425397836,
+  "test_chroma": 8.864636421203613,
+  "epochs": 30,
+  "lr": 0.001,
+  "batch_size": 128,
+  "train_time_s": 1130
+}

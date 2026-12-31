@@ -1,0 +1,13 @@
+{
+  "exp": "adamw_wd0.05",
+  "change": "Adam → AdamW(weight_decay=0.05)",
+  "best_epoch": 16,
+  "val_psnr": 25.265588741940764,
+  "val_chroma": 8.08522891998291,
+  "test_psnr": 25.128270873070882,
+  "test_chroma": 8.137299537658691,
+  "epochs": 30,
+  "lr": 0.001,
+  "batch_size": 128,
+  "train_time_s": 1012
+}

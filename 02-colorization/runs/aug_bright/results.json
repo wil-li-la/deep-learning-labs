@@ -1,0 +1,13 @@
+{
+  "exp": "aug_bright",
+  "change": "+ EMA + 亮度 augmentation（L 整張 ±0.1，也就是 ±10 L 單位）",
+  "best_epoch": 24,
+  "val_psnr": 25.427109820427816,
+  "val_chroma": 8.780305862426758,
+  "test_psnr": 25.300697691211557,
+  "test_chroma": 9.018321990966797,
+  "epochs": 30,
+  "lr": 0.001,
+  "batch_size": 128,
+  "train_time_s": 1143
+}

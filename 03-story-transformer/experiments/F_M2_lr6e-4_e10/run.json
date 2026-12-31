@@ -1,0 +1,124 @@
+{
+  "run_id": "F_M2_lr6e-4_e10",
+  "role": "final_search",
+  "ablation_cell": {
+    "model": "M2",
+    "training": "final"
+  },
+  "date": "2026-11-04",
+  "description": "最終模型探索：M2 + full + warmup/cosine，lr 6e-4，10 epoch",
+  "architecture": {
+    "model_config": {
+      "vocab_size": 8000,
+      "max_len": 128,
+      "d_model": 256,
+      "n_heads": 8,
+      "n_layers": 4,
+      "d_ff": 1024,
+      "dropout": 0.1,
+      "pad_id": 0,
+      "tie_weights": true
+    },
+    "extra_options": {
+      "use_causal_mask": true,
+      "pos_type": "learned",
+      "norm_placement": "pre-ln",
+      "norm_type": "layernorm",
+      "activation": "gelu",
+      "tie_weights": true,
+      "qkv_bias": true,
+      "final_norm": true,
+      "ending_adapter": false,
+      "adapter_dim": null
+    },
+    "diff_from_M1": "weight tying：輸出層與 token embedding 共用權重"
+  },
+  "training": {
+    "seed": 42,
+    "batch_size": 64,
+    "epochs": 10,
+    "learning_rate": 0.0006,
+    "weight_decay": 0.01,
+    "train_objective": "full",
+    "optimizer": "AdamW",
+    "scheduler": "warmup500+cosine",
+    "warmup_steps": 500,
+    "grad_clip": null,
+    "diff_from_T1": "full objective + warmup 500 + cosine，lr 6e-4，10 epoch"
+  },
+  "model": {
+    "n_params": 5248320,
+    "n_params_note": "所有參數，含 embedding，共用權重只算一次",
+    "selected_epoch": 10,
+    "selection_rule": "lowest validation ending loss"
+  },
+  "results": {
+    "val_ending_loss": 2.804461869125987,
+    "val_ending_ppl": 16.518184568826555,
+    "public_test_ending_loss": null,
+    "public_test_ending_ppl": null,
+    "training_seconds": 166.71122587285936,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 4.556683104343648,
+        "val_ending_loss": 3.708126850975099,
+        "val_ending_ppl": 40.77735288601658
+      },
+      {
+        "epoch": 2,
+        "train_loss": 3.496043739561515,
+        "val_ending_loss": 3.2736028974528315,
+        "val_ending_ppl": 26.406307378081078
+      },
+      {
+        "epoch": 3,
+        "train_loss": 3.2339885137840274,
+        "val_ending_loss": 3.086977193972117,
+        "val_ending_ppl": 21.910745837085706
+      },
+      {
+        "epoch": 4,
+        "train_loss": 3.0909085107061958,
+        "val_ending_loss": 2.987948725707526,
+        "val_ending_ppl": 19.844933310443764
+      },
+      {
+        "epoch": 5,
+        "train_loss": 2.9896384981087767,
+        "val_ending_loss": 2.922290399105488,
+        "val_ending_ppl": 18.5838030782404
+      },
+      {
+        "epoch": 6,
+        "train_loss": 2.910131778884173,
+        "val_ending_loss": 2.869120230433808,
+        "val_ending_ppl": 17.621508511463006
+      },
+      {
+        "epoch": 7,
+        "train_loss": 2.84471851312669,
+        "val_ending_loss": 2.8376301998077254,
+        "val_ending_ppl": 17.075252615409767
+      },
+      {
+        "epoch": 8,
+        "train_loss": 2.7935564967225317,
+        "val_ending_loss": 2.812705698658106,
+        "val_ending_ppl": 16.65492050608228
+      },
+      {
+        "epoch": 9,
+        "train_loss": 2.7575164588536314,
+        "val_ending_loss": 2.8058883633791503,
+        "val_ending_ppl": 16.54176447849095
+      },
+      {
+        "epoch": 10,
+        "train_loss": 2.7389704679253284,
+        "val_ending_loss": 2.804461869125987,
+        "val_ending_ppl": 16.518184568826555
+      }
+    ]
+  }
+}

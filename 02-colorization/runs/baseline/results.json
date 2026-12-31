@@ -1,0 +1,13 @@
+{
+  "exp": "baseline",
+  "change": "baseline（U-Net, Adam 1e-3, L1, 沒 scheduler, bs 128, 30 epoch, hflip）",
+  "best_epoch": 16,
+  "val_psnr": 25.231046145114334,
+  "val_chroma": 7.622086048126221,
+  "test_psnr": 25.10471293543933,
+  "test_chroma": 7.753138542175293,
+  "epochs": 30,
+  "lr": 0.001,
+  "batch_size": 128,
+  "train_time_s": 985
+}

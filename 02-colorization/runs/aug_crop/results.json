@@ -1,0 +1,13 @@
+{
+  "exp": "aug_crop",
+  "change": "+ EMA + random crop（四邊 reflect pad 4，再隨機切回 32x32）",
+  "best_epoch": 30,
+  "val_psnr": 25.471760205956038,
+  "val_chroma": 9.161307334899902,
+  "test_psnr": 25.36126858633372,
+  "test_chroma": 9.244473457336426,
+  "epochs": 30,
+  "lr": 0.001,
+  "batch_size": 128,
+  "train_time_s": 1087
+}

@@ -1,0 +1,13 @@
+{
+  "exp": "l2_loss",
+  "change": "L1 → L2 (nn.MSELoss)",
+  "best_epoch": 26,
+  "val_psnr": 25.08399900626694,
+  "val_chroma": 9.380680084228516,
+  "test_psnr": 24.989178249937243,
+  "test_chroma": 9.371966361999512,
+  "epochs": 30,
+  "lr": 0.001,
+  "batch_size": 128,
+  "train_time_s": 967
+}

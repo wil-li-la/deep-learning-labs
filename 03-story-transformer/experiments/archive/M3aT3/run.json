@@ -1,0 +1,123 @@
+{
+  "run_id": "M3aT3",
+  "role": "m3_candidate",
+  "ablation_cell": {
+    "model": "M3a",
+    "training": "T3"
+  },
+  "date": "2026-11-04",
+  "description": "M3 候選 a：M2 + SwiGLU FFN（d_ff 683，參數持平）× T3",
+  "architecture": {
+    "model_config": {
+      "vocab_size": 8000,
+      "max_len": 128,
+      "d_model": 256,
+      "n_heads": 8,
+      "n_layers": 4,
+      "d_ff": 683,
+      "dropout": 0.1,
+      "pad_id": 0,
+      "tie_weights": true,
+      "ffn_type": "swiglu"
+    },
+    "extra_options": {
+      "use_causal_mask": true,
+      "pos_type": "learned",
+      "norm_placement": "pre-ln",
+      "norm_type": "layernorm",
+      "activation": "silu-glu (swiglu)",
+      "tie_weights": true,
+      "qkv_bias": true,
+      "final_norm": true
+    },
+    "diff_from_M1": "weight tying + FFN 改成 SwiGLU（d_ff 1024 -> 683，參數持平）"
+  },
+  "training": {
+    "seed": 42,
+    "batch_size": 64,
+    "epochs": 10,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "train_objective": "full",
+    "optimizer": "AdamW",
+    "scheduler": null,
+    "warmup_steps": null,
+    "grad_clip": null,
+    "diff_from_T1": "train_objective：ending -> full（評估仍只算第 5 句與 EOS）"
+  },
+  "model": {
+    "n_params": 5250712,
+    "n_params_note": "所有參數，含 embedding，共用權重只算一次",
+    "selected_epoch": 10,
+    "selection_rule": "lowest validation ending loss"
+  },
+  "results": {
+    "val_ending_loss": 2.8369775972989615,
+    "val_ending_ppl": 17.064112898014294,
+    "public_test_ending_loss": null,
+    "public_test_ending_ppl": null,
+    "training_seconds": 174.19201248697937,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 4.325851235117299,
+        "val_ending_loss": 3.7674937057402893,
+        "val_ending_ppl": 43.27147776079
+      },
+      {
+        "epoch": 2,
+        "train_loss": 3.546352607598888,
+        "val_ending_loss": 3.3444288836794365,
+        "val_ending_ppl": 28.344383103388463
+      },
+      {
+        "epoch": 3,
+        "train_loss": 3.278928210500281,
+        "val_ending_loss": 3.1479707721430765,
+        "val_ending_ppl": 23.288758402364767
+      },
+      {
+        "epoch": 4,
+        "train_loss": 3.1348099971181638,
+        "val_ending_loss": 3.0428705940182024,
+        "val_ending_ppl": 20.965339916591756
+      },
+      {
+        "epoch": 5,
+        "train_loss": 3.0419622915381512,
+        "val_ending_loss": 2.973384552038843,
+        "val_ending_ppl": 19.558002780145635
+      },
+      {
+        "epoch": 6,
+        "train_loss": 2.974867556757819,
+        "val_ending_loss": 2.9326993009106292,
+        "val_ending_ppl": 18.778250295024804
+      },
+      {
+        "epoch": 7,
+        "train_loss": 2.9232362547429314,
+        "val_ending_loss": 2.904222938303348,
+        "val_ending_ppl": 18.25105594406323
+      },
+      {
+        "epoch": 8,
+        "train_loss": 2.881450811208129,
+        "val_ending_loss": 2.872736775680076,
+        "val_ending_ppl": 17.685352872725673
+      },
+      {
+        "epoch": 9,
+        "train_loss": 2.8469504565378445,
+        "val_ending_loss": 2.8482836140855428,
+        "val_ending_ppl": 17.25813478549645
+      },
+      {
+        "epoch": 10,
+        "train_loss": 2.817381341754892,
+        "val_ending_loss": 2.8369775972989615,
+        "val_ending_ppl": 17.064112898014294
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+ "run": "T1_bilinear_s1",
+ "seed": 1,
+ "epochs": 40,
+ "lr": 0.001,
+ "label_interp": "bilinear",
+ "select": "pixacc",
+ "bn_diag": false
+}

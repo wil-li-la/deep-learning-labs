@@ -1,0 +1,13 @@
+{
+ "normal": 24.489,
+ "swap_all": 82.017,
+ "keep_s1_only": 39.74,
+ "keep_s4_only": 53.56,
+ "swap_all_ratio": 3.349,
+ "subject_ppl": 11.705,
+ "verb_ppl": 63.528,
+ "in_context_ppl": 12.496,
+ "not_in_context_ppl": 102.017,
+ "rank_gt_100_nll_share": 0.3286,
+ "n_params": 5248320
+}

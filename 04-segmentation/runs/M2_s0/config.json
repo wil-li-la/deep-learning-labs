@@ -1,0 +1,11 @@
+{
+ "run": "M2_s0",
+ "seed": 0,
+ "epochs": 40,
+ "lr": 0.001,
+ "label_interp": "nearest",
+ "select": "miou",
+ "bn_diag": false,
+ "model": "ta",
+ "loss": "wce"
+}

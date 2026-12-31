@@ -1,0 +1,17 @@
+{
+ "run": "T3_wd01_s0",
+ "seed": 0,
+ "epochs": 40,
+ "lr": 0.001,
+ "label_interp": "nearest",
+ "select": "miou",
+ "bn_diag": false,
+ "model": "deeplab",
+ "opt": "adamw",
+ "wd": 0.01,
+ "input_scale": 1.0,
+ "loss": "ce_dice",
+ "scale_min": 0.75,
+ "scale_max": 1.25,
+ "scale_mode": "uniform"
+}

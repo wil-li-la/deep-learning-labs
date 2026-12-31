@@ -1,0 +1,121 @@
+{
+  "run_id": "M1T2",
+  "role": "ablation",
+  "ablation_cell": {
+    "model": "M1",
+    "training": "T2"
+  },
+  "date": "2026-11-03",
+  "description": "T2：加 warmup 500 步 + cosine decay 的 scheduler，其餘同 T1",
+  "architecture": {
+    "model_config": {
+      "vocab_size": 8000,
+      "max_len": 128,
+      "d_model": 256,
+      "n_heads": 8,
+      "n_layers": 4,
+      "d_ff": 1024,
+      "dropout": 0.1,
+      "pad_id": 0
+    },
+    "extra_options": {
+      "use_causal_mask": true,
+      "pos_type": "learned",
+      "norm_placement": "pre-ln",
+      "norm_type": "layernorm",
+      "activation": "gelu",
+      "tie_weights": false,
+      "qkv_bias": true,
+      "final_norm": true
+    },
+    "diff_from_M1": "baseline"
+  },
+  "training": {
+    "seed": 42,
+    "batch_size": 64,
+    "epochs": 10,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "train_objective": "ending",
+    "optimizer": "AdamW",
+    "scheduler": "warmup500+cosine",
+    "warmup_steps": 500,
+    "grad_clip": null,
+    "diff_from_T1": "scheduler：無 -> 線性 warmup 500 步後 cosine decay 到 0（每個 batch 更新一次）"
+  },
+  "model": {
+    "n_params": 7296320,
+    "n_params_note": "所有參數，含 embedding，共用權重只算一次",
+    "selected_epoch": 8,
+    "selection_rule": "lowest validation ending loss"
+  },
+  "results": {
+    "val_ending_loss": 3.26643759538188,
+    "val_ending_ppl": 26.21777446341107,
+    "public_test_ending_loss": null,
+    "public_test_ending_ppl": null,
+    "training_seconds": 169.08361659571528,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 5.0388247237341695,
+        "val_ending_loss": 4.154379110392407,
+        "val_ending_ppl": 63.71239390133434
+      },
+      {
+        "epoch": 2,
+        "train_loss": 3.9517646667351354,
+        "val_ending_loss": 3.765230097768001,
+        "val_ending_ppl": 43.1736388749755
+      },
+      {
+        "epoch": 3,
+        "train_loss": 3.5962352124430237,
+        "val_ending_loss": 3.5472768512584114,
+        "val_ending_ppl": 34.718644608565036
+      },
+      {
+        "epoch": 4,
+        "train_loss": 3.356266992766187,
+        "val_ending_loss": 3.4208687723187303,
+        "val_ending_ppl": 30.595984422329316
+      },
+      {
+        "epoch": 5,
+        "train_loss": 3.1769196486590525,
+        "val_ending_loss": 3.3517685862453663,
+        "val_ending_ppl": 28.553187789547827
+      },
+      {
+        "epoch": 6,
+        "train_loss": 3.0306918249732635,
+        "val_ending_loss": 3.3045832173850633,
+        "val_ending_ppl": 27.237187236697146
+      },
+      {
+        "epoch": 7,
+        "train_loss": 2.910328021798412,
+        "val_ending_loss": 3.2848875752981708,
+        "val_ending_ppl": 26.705981734074307
+      },
+      {
+        "epoch": 8,
+        "train_loss": 2.817185999732277,
+        "val_ending_loss": 3.26643759538188,
+        "val_ending_ppl": 26.21777446341107
+      },
+      {
+        "epoch": 9,
+        "train_loss": 2.755858088433839,
+        "val_ending_loss": 3.267092550958478,
+        "val_ending_ppl": 26.234951565507235
+      },
+      {
+        "epoch": 10,
+        "train_loss": 2.7255951821012814,
+        "val_ending_loss": 3.2669699395977716,
+        "val_ending_ppl": 26.231735059591838
+      }
+    ]
+  }
+}
